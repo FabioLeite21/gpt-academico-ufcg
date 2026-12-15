@@ -20,5 +20,5 @@ Repositório contendo o código de treinamento, avaliação (cálculo de *Bits p
 ├── notebook
 │   └── treinamento_gpt_ufcg.ipynb    # Notebook principal (pipeline completo: tokenização, treino e função evaluate)
 └── README.md
-
+```
 **Localização da função evaluate:** A função principal evaluate(...), responsável por verificar a integridade do checkpoint (SHA-256) e calcular o Bits per Byte (BPB) sobre um arquivo de texto arbitrário, está implementada diretamente nas células finais do notebook notebook/treinamento_gpt_ufcg.ipynb, compartilhando o mesmo tokenizador (TokenizadorUFCG), DataLoader e construtores de modelo (GPTModel e criar_gpt_com_rmsnorm) utilizados no treinamento.
